@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f766e" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="护腰护膝练" />
+  <title>护腰护膝健身动作库 · 稳定恢复期</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+  <link rel="apple-touch-icon" href="./icons/icon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- 顶部栏 -->
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">🛡️</div>
+        <div>
+          <h1 class="brand-title">护腰护膝动作库</h1>
+          <p class="brand-sub">腰突 + 半月板 · 稳定恢复期专用</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="btnSafety" class="icon-btn" title="安全红线原则" aria-label="安全红线原则">🩺</button>
+        <button id="btnBackup" class="icon-btn" title="备份与导入个人笔记" aria-label="备份与导入">💾</button>
+        <button id="btnTheme" class="icon-btn" title="切换深浅色模式" aria-label="切换主题">🌙</button>
+      </div>
+    </div>
+
+    <!-- 场景导航（横向滑动） -->
+    <nav class="scene-tabs" id="sceneTabs" aria-label="训练场景切换">
+      <button class="scene-tab active" data-tab="all">全部动作</button>
+      <button class="scene-tab" data-tab="gym-back">🏋️ 健身房练背</button>
+      <button class="scene-tab" data-tab="home-chest">🏠 居家练胸</button>
+      <button class="scene-tab" data-tab="home-legs">🏠 居家练腿</button>
+      <button class="scene-tab" data-tab="rehab">🩺 腰膝康复</button>
+      <button class="scene-tab" data-tab="avoid">⚠️ 高危避坑</button>
+      <button class="scene-tab" data-tab="routines">📋 训练日模板</button>
+    </nav>
+  </header>
+
+  <main class="app-main">
+    <!-- 顶部简洁安全提示条 -->
+    <div class="safety-strip" id="safetyStrip">
+      <span>⚠️ <strong>安全底线：</strong>0 刺痛/无放射麻木/无膝卡顿；本库仅作生物力学参考，不能替代医生与康复师诊断。</span>
+      <button id="btnOpenSafetyDetail" class="link-btn">查看 4 条红线</button>
+    </div>
+
+    <!-- 搜索与双伤病筛选区（训练日模板页自动隐藏） -->
+    <section class="filter-panel" id="filterPanel">
+      <div class="search-box">
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="搜动作名、肌群（如背阔肌、臀中肌）、器械..."
+          autocomplete="off"
+        />
+        <button id="btnClearSearch" class="clear-btn hidden" aria-label="清空搜索">✕</button>
+      </div>
+
+      <!-- 一键伤病筛选预设 -->
+      <div class="quick-chips" id="quickChips">
+        <button class="chip active" data-preset="all">全部等级</button>
+        <button class="chip" data-preset="both-safe">✨ 腰膝双友好</button>
+        <button class="chip" data-preset="rehab-only">🩺 康复强化</button>
+        <button class="chip" data-preset="caution-only">🟡 需谨慎控制</button>
+        <button class="chip" data-preset="favorites">⭐ 我的常练</button>
+      </div>
+
+      <!-- 精细筛选折叠行 -->
+      <div class="advanced-filters">
+        <label class="select-wrap">
+          <span>腰椎</span>
+          <select id="lumbarFilter">
+            <option value="all">全部</option>
+            <option value="rehab">🩺 康复推荐</option>
+            <option value="safe">🟢 低风险友好</option>
+            <option value="caution">🟡 谨慎控制</option>
+            <option value="avoid">🔴 高风险避坑</option>
+          </select>
+        </label>
+        <label class="select-wrap">
+          <span>半月板</span>
+          <select id="meniscusFilter">
+            <option value="all">全部</option>
+            <option value="rehab">🩺 康复推荐</option>
+            <option value="safe">🟢 低风险友好</option>
+            <option value="caution">🟡 谨慎控制</option>
+            <option value="avoid">🔴 高风险避坑</option>
+          </select>
+        </label>
+        <label class="select-wrap">
+          <span>器械</span>
+          <select id="equipmentFilter">
+            <option value="all">全部器械</option>
+            <option value="无器械">无器械（居家）</option>
+            <option value="哑铃">哑铃</option>
+            <option value="高位下拉/绳索">高位下拉/绳索</option>
+            <option value="固定器械">固定器械</option>
+            <option value="单杠/辅助架">单杠/辅助架</option>
+            <option value="杠铃">杠铃</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="result-meta">
+        <span id="resultCount">共 0 个动作</span>
+        <button id="btnResetFilters" class="link-btn hidden">重置筛选</button>
+      </div>
+    </section>
+
+    <!-- 动作卡片列表 -->
+    <section class="exercise-grid" id="exerciseGrid" aria-live="polite"></section>
+
+    <!-- 推荐训练日模板视图 -->
+    <section class="routines-view hidden" id="routinesView"></section>
+  </main>
+
+  <!-- 动作详情抽屉 / 弹窗 -->
+  <div class="modal-backdrop hidden" id="detailBackdrop" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <div class="detail-sheet" id="detailSheet">
+      <div class="sheet-header">
+        <div class="sheet-title-group">
+          <h2 id="detailTitle">动作名称</h2>
+          <p id="detailEnName" class="sheet-subtitle"></p>
+        </div>
+        <div class="sheet-header-actions">
+          <button id="btnDetailFav" class="icon-btn" title="收藏到常练" aria-label="收藏">☆</button>
+          <button id="btnCloseDetail" class="icon-btn" title="关闭" aria-label="关闭">✕</button>
+        </div>
+      </div>
+      <div class="sheet-body" id="detailBody"></div>
+    </div>
+  </div>
+
+  <!-- 安全红线原则弹窗 -->
+  <div class="modal-backdrop hidden" id="safetyBackdrop" role="dialog" aria-modal="true" aria-labelledby="safetyModalTitle">
+    <div class="info-modal">
+      <div class="sheet-header">
+        <h2 id="safetyModalTitle">🩺 稳定恢复期安全红线</h2>
+        <button class="icon-btn" data-close="safetyBackdrop" aria-label="关闭">✕</button>
+      </div>
+      <div class="info-modal-body" id="safetyModalBody"></div>
+    </div>
+  </div>
+
+  <!-- 备份与导入弹窗 -->
+  <div class="modal-backdrop hidden" id="backupBackdrop" role="dialog" aria-modal="true" aria-labelledby="backupModalTitle">
+    <div class="info-modal">
+      <div class="sheet-header">
+        <h2 id="backupModalTitle">💾 个人评级与笔记备份</h2>
+        <button class="icon-btn" data-close="backupBackdrop" aria-label="关闭">✕</button>
+      </div>
+      <div class="info-modal-body">
+        <p class="muted-text">你的收藏、按医嘱自定义修改的腰膝风险等级以及训练笔记都保存在本机浏览器中。换手机或清理缓存前可导出 JSON 备份。</p>
+        <div class="backup-actions">
+          <button id="btnExportData" class="btn-primary">导出个人数据 (JSON)</button>
+          <label class="btn-secondary file-label">
+            导入备份文件
+            <input type="file" id="importFileInput" accept="application/json" hidden />
+          </label>
+        </div>
+        <p id="backupStatus" class="backup-status"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 数据与逻辑脚本（采用普通 script 以支持本地直接打开 + PWA 离线缓存） -->
+  <script src="./data/exercises.js"></script>
+  <script src="./components/anatomy.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+  "name": "护腰护膝健身动作库",
+  "short_name": "护腰护膝练",
+  "description": "面向腰椎间盘突出与半月板损伤稳定恢复期的手机端健身与康复动作速查 PWA",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
