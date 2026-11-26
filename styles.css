@@ -722,6 +722,289 @@ button, input, select, textarea {
   -webkit-overflow-scrolling: touch;
 }
 
+/* 矢量动作分步示意组件 */
+.pose-box {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 11px;
+  margin-bottom: 14px;
+}
+
+.pose-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 9px;
+}
+
+.pose-mode-hint {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.pose-toggle-btn {
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--brand);
+  background: var(--brand-soft);
+  color: var(--brand-text);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.pose-toggle-btn.is-playing {
+  background: var(--brand);
+  color: #ffffff;
+}
+
+.pose-frames-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+@media (max-width: 360px) {
+  .pose-frames-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.pose-frame-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.pose-anim-stage {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  overflow: hidden;
+  max-width: 380px;
+  margin: 0 auto;
+}
+
+.pose-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.pose-frame-label {
+  padding: 6px 8px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--text-2);
+  text-align: center;
+  border-top: 1px solid var(--border);
+  background: var(--surface-2);
+}
+
+/* SVG 骨骼与器材样式（兼容深浅色） */
+.pose-floor {
+  stroke: var(--border);
+  stroke-width: 1.5;
+  stroke-dasharray: 4 3;
+}
+
+.pose-mat {
+  fill: var(--brand-soft);
+  stroke: var(--brand);
+  stroke-width: 0.8;
+}
+
+.pose-pad {
+  fill: var(--caution-bg);
+  stroke: var(--caution-text);
+  stroke-width: 1;
+}
+
+.pose-prop-solid {
+  fill: var(--border);
+  stroke: var(--text-3);
+  stroke-width: 1;
+}
+
+.pose-prop-leg {
+  stroke: var(--text-3);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+}
+
+.pose-bench {
+  stroke: var(--text-2);
+  stroke-width: 5.5;
+  stroke-linecap: round;
+}
+
+.pose-bar {
+  stroke: var(--text);
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+
+.pose-cable {
+  stroke: var(--text-3);
+  stroke-width: 1.6;
+  stroke-dasharray: 3 2;
+}
+
+.pose-band {
+  stroke: #8b5cf6;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 5 2;
+}
+
+.pose-weight {
+  stroke: var(--text);
+  fill: var(--text-2);
+}
+
+.pose-orbit {
+  fill: none;
+  stroke: var(--brand);
+  stroke-width: 1.4;
+  stroke-dasharray: 4 3;
+  opacity: 0.7;
+}
+
+.pose-angle-text {
+  font-size: 10.5px;
+  font-weight: 700;
+  fill: var(--brand-text);
+}
+
+.pose-limb-back {
+  fill: none;
+  stroke: var(--text-3);
+  stroke-width: 6.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.38;
+}
+
+.pose-arm-back {
+  fill: none;
+  stroke: var(--text-3);
+  stroke-width: 5.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.38;
+}
+
+.pose-torso {
+  fill: none;
+  stroke: var(--brand);
+  stroke-width: 10;
+  stroke-linecap: round;
+}
+
+.pose-torso-front {
+  fill: var(--brand);
+  stroke: var(--brand);
+  stroke-width: 4;
+  stroke-linejoin: round;
+  opacity: 0.9;
+}
+
+.pose-neck {
+  stroke: var(--brand);
+  stroke-width: 4;
+  stroke-linecap: round;
+}
+
+.pose-head {
+  fill: var(--brand);
+}
+
+.pose-limb-front {
+  fill: none;
+  stroke: var(--text);
+  stroke-width: 7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.pose-arm-front {
+  fill: none;
+  stroke: var(--brand-text);
+  stroke-width: 5.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.pose-joint {
+  fill: var(--surface);
+  stroke: var(--brand);
+  stroke-width: 1.6;
+}
+
+/* 高危避坑动作警示着色 */
+.is-danger-body.pose-torso,
+.is-danger-body.pose-limb-front,
+.is-danger-body.pose-arm-front {
+  stroke: #dc2626;
+}
+
+.is-danger-body.pose-torso-front,
+.is-danger-body.pose-head {
+  fill: #dc2626;
+  stroke: #dc2626;
+}
+
+.pose-arrow line {
+  stroke: #0284c7;
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.pose-arrow polygon {
+  fill: #0284c7;
+}
+
+.pose-arrow.is-danger line {
+  stroke: #dc2626;
+}
+
+.pose-arrow.is-danger polygon {
+  fill: #dc2626;
+}
+
+.pose-warn-ring {
+  fill: rgba(239, 68, 68, 0.16);
+  stroke: #ef4444;
+  stroke-width: 1.8;
+  stroke-dasharray: 3 2;
+}
+
+.pose-warn-x {
+  fill: #dc2626;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.pose-note-pill rect {
+  fill: var(--surface-2);
+  stroke: var(--border);
+  stroke-width: 0.9;
+  opacity: 0.94;
+}
+
+.pose-note-pill text {
+  font-size: 9.5px;
+  font-weight: 700;
+  fill: var(--text-2);
+}
+
 /* 解剖图 */
 .anatomy-wrap {
   background: var(--surface-2);

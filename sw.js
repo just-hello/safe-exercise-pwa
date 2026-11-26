@@ -1,9 +1,10 @@
-const CACHE_NAME = 'safe-exercise-pwa-v4';
+const CACHE_NAME = 'safe-exercise-pwa-v5';
 const ASSETS = [
   './',
   './styles.css',
   './app.js',
   './components/anatomy.js',
+  './components/pose-diagram.js',
   './data/exercises.js',
   './manifest.json',
   './icons/icon.svg'

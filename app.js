@@ -369,6 +369,7 @@
         .join('');
 
     els.detailBody.innerHTML = `
+      ${window.renderPoseSection ? window.renderPoseSection(ex.id) : ''}
       ${window.renderAnatomySVG(ex.primaryMuscles, ex.secondaryMuscles)}
 
       <div class="detail-section">
@@ -476,6 +477,10 @@
     els.detailBody.scrollTop = 0;
     document.body.style.overflow = 'hidden';
 
+    if (window.initPoseControls) {
+      window.initPoseControls(els.detailBody, ex.id);
+    }
+
     // 绑定替代动作跳转
     els.detailBody.querySelectorAll('[data-jump-id]').forEach((btn) => {
       btn.addEventListener('click', () => openDetail(btn.dataset.jumpId));
@@ -521,6 +526,7 @@
     backdropEl.classList.add('hidden');
     if (backdropEl === els.detailBackdrop) {
       state.activeDetailId = null;
+      if (window.stopPoseAnimation) window.stopPoseAnimation();
     }
     const anyOpen = [els.detailBackdrop, els.safetyBackdrop, els.backupBackdrop].some(
       (el) => !el.classList.contains('hidden')
