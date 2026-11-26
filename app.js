@@ -158,6 +158,8 @@
           if (!ok.includes(ex.lumbarRisk) || !ok.includes(ex.meniscusRisk)) return false;
         } else if (state.preset === 'rehab-only') {
           if (ex.lumbarRisk !== 'rehab' && ex.meniscusRisk !== 'rehab') return false;
+        } else if (state.preset === 'hip-mobility') {
+          if (!(ex.tags || []).includes('髋关节活动度')) return false;
         } else if (state.preset === 'band') {
           if (ex.equipment !== '弹力带') return false;
         } else if (state.preset === 'isometric') {

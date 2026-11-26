@@ -160,6 +160,21 @@ window.ROUTINE_TEMPLATES = [
       'legs-iso-wall-hip-abduction',
       'legs-iso-hamstring-dig'
     ]
+  },
+  {
+    id: 'tpl-hip-mobility',
+    title: '居家 10 分钟 · 护腰护膝开髋放松',
+    subtitle: '释放久坐髋部僵硬，从源头减少腰椎代偿与膝盖扭转',
+    duration: '约 10–12 分钟',
+    badge: '🦋 髋关节恢复',
+    exerciseIds: [
+      'rehab-9090-breathing',
+      'hip-supine-windshield-wipers',
+      'hip-supine-figure4',
+      'hip-supine-strap-hamstring',
+      'hip-standing-flexor-stretch',
+      'hip-standing-cars'
+    ]
   }
 ];
 
@@ -1852,5 +1867,216 @@ window.EXERCISES_DATA = [
     dosage: '腰突人群建议避开',
     alternatives: ['rehab-dead-bug', 'rehab-mcgill-curl-up'],
     tags: ['腰部反弓高危', '用死虫式替代']
+  },
+
+  // =========================================================================
+  // 五、🦋 髋关节活动度恢复（护腰护膝版：解开髋部僵硬，减少腰膝代偿）
+  // =========================================================================
+  {
+    id: 'hip-supine-windshield-wipers',
+    name: '仰卧宽距雨刮器（髋内外旋温和激活）',
+    enName: 'Supine Hip Windshield Wipers',
+    scene: 'home',
+    bodyPart: 'rehab',
+    equipment: '无器械',
+    lumbarRisk: 'rehab',
+    meniscusRisk: 'safe',
+    difficulty: '入门',
+    primaryMuscles: ['glute_med', 'adductors'],
+    secondaryMuscles: ['hip_flexors', 'deep_core'],
+    summary: '仰卧零负重释放髋关节内外旋僵硬，替代容易扭伤半月板的坐姿 90/90 硬压！',
+    lumbarNote: '控制幅度让上背与下腰轻贴垫面、仅在髋关节球窝内温和转动，不要像大力拧毛巾一样把骨盆猛翻起来拧腰。',
+    meniscusNote: '仰卧零承重且双脚踩稳垫面，只在无痛范围内轻柔左右倾倒；若内倒那侧膝盖内侧有轻微拉扯感，立刻减小倾倒幅度或把双脚再往远挪半脚减小屈膝角。',
+    steps: [
+      '仰卧瑜伽垫上，双腿屈膝至舒适无痛角度，双脚分开比肩略宽平踩地面，双手自然放体侧。',
+      '保持双肩与下背稳定，呼气时像汽车雨刮器一样，极缓慢地将双膝同步向右侧轻柔倾倒至无痛舒适角度（无需强求膝盖碰地）。',
+      '停顿 2–3 秒感受髋关节深处温和松开，吸气回中，再缓慢向左侧轻倒。',
+      '左右缓慢往返 8–10 次，动作越柔缓润滑效果越好。'
+    ],
+    breathing: '轻倒时慢呼气放松髋部，回中时吸气。',
+    mistakes: [
+      '追求把膝盖硬砸到地板，导致腰椎跟着大幅扭转离地或膝盖内侧拉痛。',
+      '双脚并拢做（会变成纯拧腰动作，务必把双脚分开宽于肩！）。'
+    ],
+    dosage: '2–3 组 × 左右缓慢交替 8–10 次（适合久坐后与练腿前）',
+    alternatives: [],
+    tags: ['髋关节活动度', '零负重开髋', '护腰护膝']
+  },
+  {
+    id: 'hip-standing-flexor-stretch',
+    name: '站姿扶墙屈髋肌伸展（不跪膝护腰版）',
+    enName: 'Standing Split-Stance Hip Flexor Stretch',
+    scene: 'home',
+    bodyPart: 'rehab',
+    equipment: '无器械',
+    lumbarRisk: 'rehab',
+    meniscusRisk: 'safe',
+    difficulty: '入门',
+    primaryMuscles: ['hip_flexors'],
+    secondaryMuscles: ['quads', 'glute_max', 'deep_core'],
+    summary: '缓解久坐髂腰肌紧张拉扯腰椎前凸！采用站姿彻底免除跪地压迫半月板。',
+    lumbarNote: '90% 的人拉伸屈髋肌时错把重心拼命前顶导致塌腰反弓！正确做法是【主动夹紧后侧臀部、把骨盆像端水盆一样微微向后卷（后倾）】，哪怕几乎不前移，腹股沟前侧也会有超强且护腰的拉伸感。',
+    meniscusNote: '完全不跪地！后腿保持自然微松站立、前膝仅轻弯不超过 30°，半月板零压迫。',
+    steps: [
+      '侧身或面对墙面/稳固椅背站立，单手扶稳保持平衡；双脚呈轻松的前后小弓步（前脚全掌、后脚脚跟微微踮起）。',
+      '保持脊柱竖直、肋骨下沉，先【用力夹紧后侧那条腿的屁股】并轻微收紧下腹，做出骨盆微微后倾。',
+      '立刻会感到后侧大腿根部前侧（腹股沟处）有温和清晰的拉伸感；若还不够，可极其缓慢地将骨盆整体前移 2–3 厘米，绝不塌腰！',
+      '保持深慢呼吸停留 25–30 秒，换边重复。'
+    ],
+    breathing: '停留期间深慢呼气，每次呼气提醒自己后侧臀肌微夹、腰部放松不反弓。',
+    mistakes: [
+      '直接单膝跪在硬地板上压迫半月板（站姿版本更安全有效）。',
+      '步子迈得极大、身体使劲往前顶把腰折成 C 字反弓。'
+    ],
+    dosage: '每侧 2–3 组 × 保持 25–30 秒（久坐族每天必做）',
+    alternatives: [],
+    tags: ['髋关节活动度', '缓解久坐腰紧', '不跪膝']
+  },
+  {
+    id: 'hip-supine-figure4',
+    name: '仰卧 4 字臀肌 / 梨状肌拉伸（护腰护膝版）',
+    enName: 'Supine Figure-4 Glute Stretch',
+    scene: 'home',
+    bodyPart: 'rehab',
+    equipment: '无器械',
+    lumbarRisk: 'rehab',
+    meniscusRisk: 'caution',
+    difficulty: '入门',
+    primaryMuscles: ['glute_max', 'glute_med'],
+    secondaryMuscles: ['hamstrings'],
+    summary: '安全松解紧绷的臀大肌与梨状肌（减少坐骨神经卡压感），比鸽子式护膝十倍！',
+    lumbarNote: '核心红线：抬腿拉伸时【尾骨与下背必须始终平贴垫子】，严禁把屁股卷离地面猛抱膝盖（那会直接挤压腰椎间盘后缘）。',
+    meniscusNote: '上方翘起的那条腿务必【主动勾紧脚尖（踝背屈）】以锁紧保护膝关节防扭转！如果拉抱大腿时上方膝盖外侧/内侧出现任何拉扯刺痛，请改用降阶版：下方脚不离地，仅用手轻柔外推上方大腿近端。',
+    steps: [
+      '仰卧垫上双腿屈膝踩地，将右脚脚踝外侧搭在左大腿靠近膝盖上方处，双腿呈数字“4”字形。',
+      '【先勾紧右脚脚尖】保护右膝，尾骨沉稳贴地；初学者左脚保持踩地、右手轻柔扶右大腿内侧微微外展即可。',
+      '进阶且腰膝无痛者：双手穿过腿缝轻抱左大腿后侧（或用毛巾绕住大腿后侧免去耸肩抬头），缓慢将左腿拉向胸口直至右臀深处有温和酸胀拉伸感。',
+      '全程保持尾骨贴地、肩颈放松，停留 25–30 秒后换边。'
+    ],
+    breathing: '深吸气后缓慢长呼气，借呼气放松深层臀肌。',
+    mistakes: [
+      '为了拉得更近而把屁股整个卷离垫子、含胸抬头硬拽（极伤腰突！）。',
+      '上方脚松垮耷拉、膝盖出现拧痛还硬拉（立即勾脚尖并退回降阶版）。'
+    ],
+    dosage: '每侧 2 组 × 25–30 秒（温和酸胀 3/10 即可，忌蛮力）',
+    alternatives: ['hip-supine-windshield-wipers'],
+    tags: ['髋关节活动度', '松解梨状肌', '替代鸽子式']
+  },
+  {
+    id: 'hip-supine-strap-hamstring',
+    name: '仰卧毛巾 / 弹力带腘绳肌温和伸展',
+    enName: 'Supine Strap Hamstring Stretch',
+    scene: 'home',
+    bodyPart: 'rehab',
+    equipment: '无器械',
+    lumbarRisk: 'rehab',
+    meniscusRisk: 'safe',
+    difficulty: '入门',
+    primaryMuscles: ['hamstrings'],
+    secondaryMuscles: ['calves'],
+    summary: '腰突绝对不能站姿弯腰摸脚尖！用仰卧毛巾/弹力带法在零腰压下安全打开髋屈曲幅度。',
+    lumbarNote: '对侧腿务必【屈膝脚踩地】稳住下背贴垫，避免骨盆翻转；重要提醒：腰突人群若拉伸时脚底或小腿出现“过电/发麻/针刺感”，这是拉扯到坐骨神经，必须立刻微屈膝减小角度并把脚尖略微放松，切勿硬拉！',
+    meniscusNote: '膝盖保持自然微屈 5°–10°（绝不向后死锁超伸），零挤压负荷。',
+    steps: [
+      '仰卧垫上，左腿屈膝脚踩稳地面保护腰椎，用一条长浴巾或弹力带套住右脚前脚掌/足弓。',
+      '双手轻松拉住毛巾两端（双肘贴地保持肩颈放松），缓慢将右腿抬起至大腿后侧出现温和拉伸感（通常 60°–75° 即可，不必强求 90°）。',
+      '保持右膝极轻微解锁、脚尖无需拼命猛勾（避免刺激神经），感受大腿后侧中段柔和拉长。',
+      '温和保持 20–30 秒后缓慢屈膝放下，换边重复。'
+    ],
+    breathing: '平稳深呼吸，借呼气缓慢放松大腿后侧。',
+    mistakes: [
+      '像体前屈一样站着弯腰硬够脚尖（腰突最常见伤腰姿势！）。',
+      '出现腿麻/过电感还误以为是“拉筋有效果”继续硬拽。',
+      '膝盖死死锁直超伸压迫膝后关节囊。'
+    ],
+    dosage: '每侧 2 组 × 20–30 秒（柔和牵拉，零神经麻木）',
+    alternatives: [],
+    tags: ['髋关节活动度', '替代弯腰拉筋', '毛巾弹力带通用']
+  },
+  {
+    id: 'hip-standing-cars',
+    name: '扶墙站姿髋关节控制画圈（Hip CARs）',
+    enName: 'Standing Controlled Articular Rotations (Hip CARs)',
+    scene: 'both',
+    bodyPart: 'rehab',
+    equipment: '无器械',
+    lumbarRisk: 'rehab',
+    meniscusRisk: 'safe',
+    difficulty: '入门',
+    primaryMuscles: ['hip_flexors', 'glute_med', 'glute_max'],
+    secondaryMuscles: ['deep_core', 'adductors'],
+    summary: '专业运动康复界王牌“髋关节润滑保养操”：主动控制全向画圈，唤醒髋周小肌群。',
+    lumbarNote: '全程像“焊死”一样保持腰椎与骨盆中立不动！宁可画一个小而干净的圈，绝不靠塌腰或扭屁股来凑大圈。',
+    meniscusNote: '工作腿悬空零负重、支撑腿微解锁稳站不扭转，对半月板极度安全。',
+    steps: [
+      '侧身站立，一手稳扶墙面或稳固椅背，支撑腿站稳微解锁、全身收紧核心。',
+      '抬起外侧腿（屈膝约 90°）缓慢向正前方抬高至无痛最高点（腰不圆）。',
+      '保持高度，像“跨过一道侧栏”一样将膝盖平稳向身体外侧打开（骨盆不跟着歪转）。',
+      '再轻柔把脚跟向后微旋抬起、顺势将大腿划向身体后下方（腰不塌），最后自然并回起点；慢速画完 4–5 圈后可反向画圈，换边。'
+    ],
+    breathing: '保持均匀浅呼吸与核心微紧，每画 1 整圈用时 5–6 秒（越慢越有效）。',
+    mistakes: [
+      '甩腿画得飞快，靠惯性晃来晃去。',
+      '腿往后划时明显塌腰、往外开时整个骨盆跟着翻过去。'
+    ],
+    dosage: '每侧 2 组 × 正反各慢速画圈 4–5 圈（非常适合练腿/练背前热身）',
+    alternatives: ['hip-supine-windshield-wipers'],
+    tags: ['髋关节活动度', '关节润滑保养', '练前必做']
+  },
+  {
+    id: 'hip-standing-adductor-shift',
+    name: '站姿扶桌宽距微移（内收肌与髋外展放松）',
+    enName: 'Standing Supported Adductor Shift',
+    scene: 'home',
+    bodyPart: 'rehab',
+    equipment: '无器械',
+    lumbarRisk: 'safe',
+    meniscusRisk: 'caution',
+    difficulty: '入门',
+    primaryMuscles: ['adductors', 'glute_med'],
+    secondaryMuscles: ['hamstrings', 'deep_core'],
+    summary: '替代伤膝又塌腰的“青蛙趴”：站姿扶桌温和打开大腿内侧与髋内收肌群。',
+    lumbarNote: '双手稳撑桌面分担上身重量，脊柱保持笔直中立、屁股微后推，腰椎几乎零负担。',
+    meniscusNote: '严格限制屈膝幅度在【≤25°–30°】的极浅角度，弯曲侧膝盖严格对准脚尖方向，避免膝内侧挤压；如有不适立即缩小步距。',
+    steps: [
+      '面对稳固餐桌/沙发背站立，双手撑稳台面，双脚向两侧平稳分开略宽于肩（脚尖朝正前方或微外展 10°）。',
+      '保持后背挺直、核心微收，呼气时将重心缓慢向右侧平移，右膝仅极轻微弯曲（≤25°）、左腿自然伸直不锁死。',
+      '感受左侧大腿内侧出现温和拉长感，停顿 3–5 秒。',
+      '吸气平稳移回中间，再缓慢移向左侧交替进行。'
+    ],
+    breathing: '向一侧平移拉伸时呼气，回中时吸气。',
+    mistakes: [
+      '学网上做“跪地青蛙趴”（膝内侧直接跪压地板，半月板高风险且极易塌腰）。',
+      '侧移时蹲得太深超过 45° 或弯腰驼背。'
+    ],
+    dosage: '2 组 × 左右缓慢交替 8–10 次（每次停留 3–5 秒）',
+    alternatives: ['hip-supine-windshield-wipers'],
+    tags: ['髋关节活动度', '替代青蛙趴', '限浅角度']
+  },
+  {
+    id: 'hip-deep-pigeon-avoid',
+    name: '深度鸽子式 / 坐姿强压 90-90 开髋',
+    enName: 'Deep Pigeon Pose / Forced 90-90',
+    scene: 'home',
+    bodyPart: 'rehab',
+    equipment: '无器械',
+    lumbarRisk: 'caution',
+    meniscusRisk: 'avoid',
+    difficulty: '高危警示',
+    primaryMuscles: ['glute_max', 'glute_med'],
+    secondaryMuscles: ['hip_flexors'],
+    summary: '开髋常见高危陷阱：髋关节本来就紧的人硬压鸽子式，旋转扭矩会全部转嫁拧伤半月板！',
+    lumbarNote: '髋外旋不足时硬坐下去，往往会导致骨盆严重歪斜和下腰椎侧弯代偿，加重单侧腰部不适。',
+    meniscusNote: '半月板损伤人群的大忌！前腿处于深度屈膝 + 强外旋 + 体重下压状态，半月板承受极大扭转剪切力，非常容易诱发膝内/外侧撕裂痛或关节积液。',
+    steps: [
+      '⚠️ 想安全打开髋外旋与放松臀肌，请直接改用仰卧零负重的【仰卧 4 字拉伸（勾脚尖护膝版）】和【仰卧宽距雨刮器】！'
+    ],
+    breathing: '建议直接替换为下方仰卧安全开髋动作。',
+    mistakes: [
+      '跟着普通瑜伽或健身开髋视频盲目硬压鸽子式，以为膝盖发酸是“筋拉开了”（其实是半月板在抗议！）。'
+    ],
+    dosage: '半月板损伤建议避开，改做仰卧开髋组合',
+    alternatives: ['hip-supine-figure4', 'hip-supine-windshield-wipers', 'hip-standing-cars'],
+    tags: ['髋关节活动度', '半月板高危', '开髋避坑']
   }
 ];
