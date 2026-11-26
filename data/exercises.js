@@ -85,8 +85,8 @@ window.ROUTINE_TEMPLATES = [
   {
     id: 'tpl-gym-back',
     title: '健身房 · 护腰练背日',
-    subtitle: '全程靠垫卸载或垂直减压，避开悬空屈髋',
-    duration: '约 40–50 分钟',
+    subtitle: '全程靠垫卸载或垂直减压，加入绳索面拉护肩稳背',
+    duration: '约 45–55 分钟',
     badge: '🏋️ 健身房',
     exerciseIds: [
       'rehab-dead-bug',
@@ -94,6 +94,7 @@ window.ROUTINE_TEMPLATES = [
       'back-lat-pulldown-wide',
       'back-chest-supported-db-row',
       'back-chest-supported-machine-row',
+      'back-cable-face-pull',
       'back-reverse-pec-deck'
     ]
   },
@@ -142,6 +143,22 @@ window.ROUTINE_TEMPLATES = [
       'legs-glute-bridge',
       'legs-slr',
       'legs-clamshell'
+    ]
+  },
+  {
+    id: 'tpl-band-iso',
+    title: '居家 · 弹力带 + 等长零冲击强化',
+    subtitle: '关节零摩擦抗阻，适合状态微紧或想精细强化时练',
+    duration: '约 20–30 分钟',
+    badge: '🪢 弹力带/等长',
+    exerciseIds: [
+      'back-band-pull-apart',
+      'chest-band-press',
+      'rehab-band-pallof-press',
+      'legs-band-monster-walk',
+      'legs-band-glute-bridge',
+      'legs-iso-wall-hip-abduction',
+      'legs-iso-hamstring-dig'
     ]
   }
 ];
@@ -332,6 +349,127 @@ window.EXERCISES_DATA = [
     dosage: '3–4 组 × 12–15 次，小重量重感受',
     alternatives: [],
     tags: ['改善圆肩', '腰膝双友好', '上背塑形']
+  },
+  {
+    id: 'back-cable-face-pull',
+    name: '龙门架绳索面拉',
+    enName: 'Cable Face Pull',
+    scene: 'gym',
+    bodyPart: 'back',
+    equipment: '高位下拉/绳索',
+    lumbarRisk: 'safe',
+    meniscusRisk: 'safe',
+    difficulty: '入门',
+    primaryMuscles: ['rear_delt', 'rhomboids', 'traps'],
+    secondaryMuscles: ['deep_core', 'forearms'],
+    summary: '上背与肩袖稳定神作！改善含胸圆肩，小健身房龙门架挂双头绳就能练。',
+    lumbarNote: '采用【双脚前后错步稳站】或【坐姿长凳】面对龙门架，肋骨下沉收紧核心，严禁配重太重导致向后仰腰借力。',
+    meniscusNote: '注意避开网上常见的“单膝跪地版面拉”（压迫半月板），改为双脚稳站微解锁或坐姿即可零膝压。',
+    steps: [
+      '将龙门架滑轮调至额头至上胸高度，安装双头绳索，双手大拇指朝向自己（外旋对握）抓握绳尾。',
+      '退后两步拉直绳索，双脚前后错步站稳、膝盖微松、腹部轻收锁住腰椎中立。',
+      '呼气时手肘抬高略低于肩，将绳结平稳拉向眉心/鼻梁方向，同时双手向两侧打开做肩外旋（摆出“双臂展二头”姿势）。',
+      '顶峰挤压中上背与肩后束停顿 1–2 秒，吸气缓慢控制放回。'
+    ],
+    breathing: '后拉外旋时呼气，缓慢放回时吸气，躯干纹丝不动。',
+    mistakes: [
+      '贪大重量导致全身往后倒、猛烈反弓腰椎借力。',
+      '手肘掉得比手腕还低，或者手腕向内翻导致没有肩外旋效果。',
+      '单膝直接跪在健身房地板上做（伤半月板）。'
+    ],
+    dosage: '3–4 组 × 12–15 次，轻至中等重量重控制',
+    alternatives: ['back-band-pull-apart', 'back-reverse-pec-deck'],
+    tags: ['护肩稳背', '改善圆肩', '小健身房标配']
+  },
+  {
+    id: 'back-band-pull-apart',
+    name: '弹力带水平撕拉',
+    enName: 'Band Pull-Apart',
+    scene: 'both',
+    bodyPart: 'back',
+    equipment: '弹力带',
+    lumbarRisk: 'safe',
+    meniscusRisk: 'safe',
+    difficulty: '入门',
+    primaryMuscles: ['rear_delt', 'rhomboids'],
+    secondaryMuscles: ['traps', 'deep_core'],
+    summary: '随时随地可练的上背与肩袖激活王牌，绳索面拉的最佳居家弹力带平替。',
+    lumbarNote: '站姿或坐姿脊柱中立位完成，注意拉到最宽时不要顶胸反弓腰椎，保持肋骨微微下沉。',
+    meniscusNote: '站姿微解锁膝盖或坐稳椅子上完成，半月板零负担。',
+    steps: [
+      '双手掌心朝上（更护肩）或掌心朝下，与肩同宽抓握弹力带，双臂向前平举与胸同高、手肘微屈锁定。',
+      '沉肩远离耳朵，核心微收，呼气时用中上背发力将弹力带向两侧水平拉开直至轻触胸口。',
+      '感受肩胛骨向中间平顺靠拢，顶峰停顿 1–2 秒。',
+      '吸气缓慢对抗弹力回弹还原，切忌瞬间松手弹回。'
+    ],
+    breathing: '向两侧拉开呼气，缓慢收回吸气。',
+    mistakes: [
+      '拉开瞬间耸肩或大幅挺肚子反弓腰椎。',
+      '手腕大幅度向后折弯。'
+    ],
+    dosage: '3–4 组 × 15–20 次（适合作为练背/练胸前热身或久坐放松）',
+    alternatives: [],
+    tags: ['弹力带', '居家练背', '面拉平替']
+  },
+  {
+    id: 'back-band-seated-row',
+    name: '椅子坐姿弹力带划船',
+    enName: 'Seated Resistance Band Row',
+    scene: 'home',
+    bodyPart: 'back',
+    equipment: '弹力带',
+    lumbarRisk: 'caution',
+    meniscusRisk: 'safe',
+    difficulty: '入门',
+    primaryMuscles: ['lats', 'rhomboids'],
+    secondaryMuscles: ['rear_delt', 'biceps', 'deep_core'],
+    summary: '居家练背实用主力：建议坐椅子而非席地长坐，防止腘绳肌紧拉弯腰椎。',
+    lumbarNote: '传统坐地板直腿划船对腘绳肌偏紧的人极易诱发骨盆后倾弓腰！改为【坐稳固椅子、弹力带固定在前方门锚/稳固桌腿或双脚微屈踩带】，能轻松保持脊柱绝对中立。',
+    meniscusNote: '双脚舒适着地或微屈 15°–20° 踩住弹力带，膝盖无屈伸挤压风险。',
+    steps: [
+      '将长弹力带中段稳固绕在前方与下胸齐平的门锚/坚固立柱上（或坐稳椅子双脚踩实带子并防滑脱）。',
+      '坐直挺胸、肋骨下沉收核心，双手对握弹力带两端自然前伸。',
+      '呼气时先沉肩后缩肩胛，再将手肘贴近躯干向髋部后拉，顶峰夹背停顿 1–2 秒。',
+      '吸气缓慢放回，全程躯干保持竖直绝不前弓后仰。'
+    ],
+    breathing: '后拉夹背呼气，缓慢前放吸气。',
+    mistakes: [
+      '坐在地板上直腿硬拉导致下背拱成圆弧（请坐椅子！）。',
+      '弹力带没绕牢脚底突然滑脱弹伤自己（务必绕脚心一周并穿鞋）。'
+    ],
+    dosage: '3–4 组 × 12–15 次',
+    alternatives: ['back-band-pull-apart', 'back-iso-prone-yw'],
+    tags: ['弹力带', '居家练背', '坐椅更护腰']
+  },
+  {
+    id: 'back-iso-prone-yw',
+    name: '俯卧垫腹等长 W/Y 字夹背',
+    enName: 'Prone Isometric W/Y Hold',
+    scene: 'home',
+    bodyPart: 'back',
+    equipment: '无器械',
+    lumbarRisk: 'safe',
+    meniscusRisk: 'safe',
+    difficulty: '入门',
+    primaryMuscles: ['rhomboids', 'traps', 'rear_delt'],
+    secondaryMuscles: ['erectors', 'deep_core'],
+    summary: '居家零器械等长练背：通过腹部垫薄枕防止塌腰，安全强化中下斜方肌。',
+    lumbarNote: '关键护腰技巧：在【下腹与骨盆下方垫一个薄枕或折叠浴巾】，骨盆略微后倾收紧臀腹；只需轻抬双臂与肩胛，胸口无需拼命挺高离地，完全不会挤压腰椎小关节！',
+    meniscusNote: '双腿平直放松铺在垫上，半月板零负担。',
+    steps: [
+      '俯卧瑜伽垫上，下腹垫一条折叠毛巾/薄枕，额头轻靠另一条卷起的毛巾保持颈椎中立。',
+      '【W 字位】：屈肘贴近体侧呈 W 形、大拇指朝天花板；或【Y 字位】：双臂斜前伸呈 Y 形。',
+      '微夹臀收腹，呼气时仅用中上背力量将双臂和肩胛骨轻抬离地几厘米并向脊柱中线夹紧。',
+      '保持平稳呼吸等长定住 10–15 秒，缓慢放下休息 5 秒再重复。'
+    ],
+    breathing: '抬起夹背定住期间保持小幅均匀呼吸，切忌憋气。',
+    mistakes: [
+      '像“小燕飞”一样猛烈抬头挺胸翘脚（过度反弓压迫腰椎后部结构！）。',
+      '耸肩靠近耳朵，上斜方肌发酸而中背没感觉。'
+    ],
+    dosage: '3–4 组 × 每次等长保持 10–15 秒（W 字与 Y 字可交替练）',
+    alternatives: ['back-band-pull-apart'],
+    tags: ['等长收缩', '居家练背', '腹垫薄枕防反弓']
   },
   {
     id: 'back-straight-arm-pulldown',
@@ -688,7 +826,67 @@ window.EXERCISES_DATA = [
     ],
     dosage: '3 组 × 持续夹压 15–20 秒（或前推 12–15 次）',
     alternatives: [],
-    tags: ['收尾泵感', '零关节负担', '随时可练']
+    tags: ['等长收缩', '收尾泵感', '零关节负担', '随时可练']
+  },
+  {
+    id: 'chest-band-press',
+    name: '弹力带绕背推胸 / 夹胸',
+    enName: 'Resistance Band Chest Press / Fly',
+    scene: 'home',
+    bodyPart: 'chest',
+    equipment: '弹力带',
+    lumbarRisk: 'safe',
+    meniscusRisk: 'safe',
+    difficulty: '入门',
+    primaryMuscles: ['chest'],
+    secondaryMuscles: ['triceps', 'front_delt', 'deep_core'],
+    summary: '居家练胸极佳补充：站姿绕背后推胸，彻底免除俯卧撑的塌腰与手腕压力。',
+    lumbarNote: '建议采用【双脚前后错步站稳】或【后背轻靠墙面站姿】，收腹锁住肋骨，推出时腰部绝不向前顶挺。',
+    meniscusNote: '站姿膝盖微解锁不屈蹲，半月板零压力。',
+    steps: [
+      '将弹力带绕过上背部（肩胛骨下方），双手从腋下穿出握紧弹力带两端，双脚前后错步站稳。',
+      '沉肩挺胸收核心，大臂与躯干呈约 45° 夹角。',
+      '呼气时胸肌发力将双手向前平推并略向中线靠拢（类似哑铃卧推轨迹），顶峰挤压胸肌停顿 1 秒。',
+      '吸气缓慢控制收回至手肘略低于肩平面即可。'
+    ],
+    breathing: '向前推出呼气，缓慢收回吸气。',
+    mistakes: [
+      '弹力带滑到脖子后方拉扯颈椎（确保卡在肩胛骨下方与腋下线）。',
+      '推出时挺肚子反弓腰椎或过度耸肩。'
+    ],
+    dosage: '3–4 组 × 12–15 次（最后几下顶峰停顿 2 秒泵感极佳）',
+    alternatives: ['chest-incline-pushup'],
+    tags: ['弹力带', '居家练胸', '零塌腰风险']
+  },
+  {
+    id: 'chest-iso-doorframe-push',
+    name: '门框等长胸肌推压',
+    enName: 'Isometric Doorframe Chest Press',
+    scene: 'home',
+    bodyPart: 'chest',
+    equipment: '无器械',
+    lumbarRisk: 'safe',
+    meniscusRisk: 'safe',
+    difficulty: '入门',
+    primaryMuscles: ['chest'],
+    secondaryMuscles: ['front_delt', 'triceps', 'deep_core'],
+    summary: '零器械高张力等长练胸：利用家里门框对抗推压，能输出极大胸肌张力且零腰膝风险。',
+    lumbarNote: '双脚前后微错步站稳、保持脊柱竖直中立，发力方向向前内侧，腰椎无弯折无压迫。',
+    meniscusNote: '自然站立位，半月板完全无负重。',
+    steps: [
+      '站在稳固门框中央，双脚前后错步站稳，双臂屈肘约 90°（略低于肩高），手掌与前臂贴在两侧门框后缘。',
+      '沉肩挺胸收核心，想象用胸肌把两侧门框向正前方和中间挤压推倒。',
+      '逐渐加力至约 70%–80% 最大发力，保持平稳呼吸持续等长发力 8–12 秒。',
+      '缓慢撤力放松 15–20 秒后进行下一次。'
+    ],
+    breathing: '持续发力期间务必保持小幅顺畅呼吸，切勿憋气。',
+    mistakes: [
+      '手肘举得高于肩膀导致肩前侧挤痛（手肘保持略低于肩）。',
+      '发力太猛时脖子紧绷、憋气脸红。'
+    ],
+    dosage: '3–4 组 × 持续推压 8–12 秒（可作为俯卧撑后力竭收尾）',
+    alternatives: ['chest-isometric-squeeze'],
+    tags: ['等长收缩', '居家练胸', '高张力零伤']
   },
   {
     id: 'chest-knee-pushup',
@@ -867,7 +1065,7 @@ window.EXERCISES_DATA = [
     ],
     dosage: '3–4 组 × 20–45 秒（以大腿前侧酸胀、膝盖 0 痛为准）',
     alternatives: ['legs-slr'],
-    tags: ['限30-45度', '靠墙护腰', '稳膝王牌']
+    tags: ['等长收缩', '限30-45度', '靠墙护腰', '稳膝王牌']
   },
   {
     id: 'legs-clamshell',
@@ -957,6 +1155,157 @@ window.EXERCISES_DATA = [
     dosage: '3 组 × 15–20 次',
     alternatives: [],
     tags: ['踝膝缓冲', '腰膝双友好', '居家易做']
+  },
+  {
+    id: 'legs-band-monster-walk',
+    name: '弹力带微屈膝横向螃蟹步',
+    enName: 'Banded Lateral Walk (Mini-Bend)',
+    scene: 'home',
+    bodyPart: 'legs',
+    equipment: '弹力带',
+    lumbarRisk: 'safe',
+    meniscusRisk: 'rehab',
+    difficulty: '入门',
+    primaryMuscles: ['glute_med'],
+    secondaryMuscles: ['glute_max', 'quads', 'deep_core'],
+    summary: '半月板稳定期顶级臀中肌动态护膝训练，关键是“仅微屈膝、绝不深蹲”。',
+    lumbarNote: '上身保持微前倾不超过 10°、脊柱挺直收腹，横向迈步时上半身像水平滑轨一样不左右摇晃甩腰。',
+    meniscusNote: '半月板损伤人群【只需微屈膝 15°–25°】，双脚脚尖始终朝正前方、膝盖绝不向内扣；若脚踝套带阻力太大导致膝盖不适，请把弹力带往上移到膝盖上方大腿处！',
+    steps: [
+      '将迷你弹力圈套在膝盖上方约 5 厘米处（进阶可套在脚踝上方），双脚与肩同宽站立让弹力带保持微张力。',
+      '髋部微微后推、膝盖仅轻度弯曲约 15°–25°（绝对不要蹲低），脚尖全程朝正前方。',
+      '臀部外侧发力，右脚向右侧横跨一小步（约 20–30 厘米），左脚有控制地跟进半步（切忌双脚完全并拢卸掉张力）。',
+      '向右走 8–10 步后，再平稳向左走回 8–10 步为 1 组。'
+    ],
+    breathing: '平稳自然呼吸，配合步频匀速发力。',
+    mistakes: [
+      '蹲得太低（超过 45°–60° 会增加半月板压力）。',
+      '迈步时身体左右剧烈摇摆、用惯性甩腿。',
+      '脚尖向外撇成外八字或膝盖向内塌陷。'
+    ],
+    dosage: '3 组 × 左右各 8–10 步（以臀外侧明显酸胀、膝盖 0 痛为准）',
+    alternatives: ['legs-clamshell', 'legs-side-lying-abduction'],
+    tags: ['弹力带', '稳膝必练', '限微屈膝15-25度']
+  },
+  {
+    id: 'legs-band-glute-bridge',
+    name: '弹力带进阶臀桥',
+    enName: 'Banded Glute Bridge',
+    scene: 'home',
+    bodyPart: 'legs',
+    equipment: '弹力带',
+    lumbarRisk: 'rehab',
+    meniscusRisk: 'rehab',
+    difficulty: '入门',
+    primaryMuscles: ['glute_max', 'glute_med'],
+    secondaryMuscles: ['hamstrings', 'deep_core'],
+    summary: '给腰膝双康复王牌“双腿臀桥”加装弹力带：同时点亮臀大肌与防膝内扣的臀中肌！',
+    lumbarNote: '与双腿臀桥原则一致：核心微收、顶起至肩-髋-膝一条直线即可，绝不顶腰过伸。',
+    meniscusNote: '膝上套弹力带给予轻柔向外对抗提示，能有效训练神经肌肉“抗膝内扣”习惯，同时仰卧位对半月板几乎无轴向压迫。',
+    steps: [
+      '将弹力圈套在双侧膝盖上方约 5 厘米处，仰卧屈膝、双脚与髋同宽踩稳地面。',
+      '发力前双膝先轻微向外顶开对抗弹力带，使膝盖对准脚尖。',
+      '呼气脚跟下踩，臀部发力顶起骨盆至肩-髋-膝成直线，顶峰可保持微外撑停顿 2 秒。',
+      '吸气缓慢控制落回垫面，全程保持弹力带微张力。'
+    ],
+    breathing: '顶起夹臀呼气，控制下落吸气。',
+    mistakes: [
+      '抬起时忘记顶住弹力带导致双膝被带子拉向内扣。',
+      '拼命顶肚子反弓腰椎。'
+    ],
+    dosage: '3–4 组 × 12–15 次，顶峰停顿 2 秒',
+    alternatives: ['legs-glute-bridge'],
+    tags: ['弹力带', '腰膝双康复', '抗膝内扣']
+  },
+  {
+    id: 'legs-iso-hamstring-dig',
+    name: '仰卧足跟下压等长腘绳肌收缩',
+    enName: 'Isometric Hamstring Heel Dig',
+    scene: 'home',
+    bodyPart: 'legs',
+    equipment: '无器械',
+    lumbarRisk: 'safe',
+    meniscusRisk: 'rehab',
+    difficulty: '入门',
+    primaryMuscles: ['hamstrings'],
+    secondaryMuscles: ['glute_max', 'calves'],
+    summary: '半月板康复经典等长动作：膝关节零移动、零摩擦，精准强化大腿后侧稳膝肌群。',
+    lumbarNote: '仰卧平躺位下背自然贴垫，发力局限于下肢后链，腰椎完全零压力。',
+    meniscusNote: '腘绳肌是膝关节重要的动态稳定器，但器械腿弯举或硬拉容易刺激半月板/腰椎；本动作在无痛的 30°–45° 浅屈膝角度做纯静态等长收缩，极度安全！',
+    steps: [
+      '仰卧在瑜伽垫上，双腿（或单腿）舒适微屈膝约 30°–45°，脚尖勾起仅用脚后跟抵住垫面。',
+      '想象脚后跟一方面垂直向下踩进地板、同时向屁股方向“拉动垫子”（但脚跟实际保持静止不动）。',
+      '感受大腿后侧腘绳肌明显收紧发硬，保持平稳呼吸持续等长发力 6–8 秒。',
+      '缓慢放松 4 秒为 1 次，可双腿同时练或单腿交替练。'
+    ],
+    breathing: '静态发力时保持均匀呼吸，不要憋气或耸肩。',
+    mistakes: [
+      '一发力就把屁股抬离地面或猛拱腰（臀部与腰部全程轻贴垫面）。',
+      '一上来用 100% 蛮力导致大腿后侧抽筋（从 50%–70% 力度循序渐进）。'
+    ],
+    dosage: '3 组 × 10–12 次（每次等长保持 6–8 秒）',
+    alternatives: ['legs-glute-bridge'],
+    tags: ['等长收缩', '半月板康复', '大腿后侧零磨损']
+  },
+  {
+    id: 'legs-iso-pillow-squeeze',
+    name: '仰卧屈膝等长夹枕',
+    enName: 'Isometric Pillow Squeeze (Adduction)',
+    scene: 'home',
+    bodyPart: 'legs',
+    equipment: '无器械',
+    lumbarRisk: 'rehab',
+    meniscusRisk: 'rehab',
+    difficulty: '入门',
+    primaryMuscles: ['adductors', 'vmo'],
+    secondaryMuscles: ['deep_core'],
+    summary: '物理治疗师常用腰膝双康复等长动作：温和激活大腿内侧、股内侧斜肌与深层核心。',
+    lumbarNote: '呼气配合温和夹枕可自然联动盆底肌与腹横肌收紧，稳定骨盆与骶髂关节，对腰突恢复非常友好。',
+    meniscusNote: '零负重静态挤压，有助于平衡膝关节内外侧肌力、辅助激活护膝关键的股内侧斜肌（VMO）；注意如膝内侧有压痛则把枕头放厚或减轻挤压力度。',
+    steps: [
+      '仰卧屈膝（膝盖保持舒适无痛角度，脚距臀部约一脚半），在双膝内侧夹一个厚抱枕或折叠厚浴巾。',
+      '先轻呼气收紧下腹，同时双膝均匀向内挤压抱枕（约 60%–70% 力度，全程无膝痛）。',
+      '保持挤压状态并平稳呼吸 6–8 秒，感受大腿内侧与下腹同时发紧。',
+      '缓慢放松 3–4 秒后重复。'
+    ],
+    breathing: '呼气启动夹枕，保持期间平稳呼吸。',
+    mistakes: [
+      '发力过猛引起膝内侧挤压痛（立刻换软枕并降至 50% 柔和发力）。',
+      '夹枕时憋气或下背拱起离地。'
+    ],
+    dosage: '3 组 × 10–12 次（每次等长保持 6–8 秒）',
+    alternatives: ['rehab-quad-set-ankle-pump'],
+    tags: ['等长收缩', '腰膝双康复', '内收肌与深核']
+  },
+  {
+    id: 'legs-iso-wall-hip-abduction',
+    name: '靠墙单腿外推等长臀中肌',
+    enName: 'Wall Isometric Hip Abduction',
+    scene: 'home',
+    bodyPart: 'legs',
+    equipment: '无器械',
+    lumbarRisk: 'safe',
+    meniscusRisk: 'rehab',
+    difficulty: '进阶',
+    primaryMuscles: ['glute_med'],
+    secondaryMuscles: ['quads', 'deep_core'],
+    summary: '站姿护膝黑科技：靠墙静力外顶，零屈膝磨损却能让支撑腿臀中肌瞬间酸爽燃爆！',
+    lumbarNote: '脊柱保持完全直立中立，严禁把身体斜靠在墙上或塌腰歪骨盆。',
+    meniscusNote: '支撑腿保持直立微解锁（5°–10° 不锁死），膝盖无动态屈伸剪切，却能在真实站姿承重下练强臀中肌来稳住半月板力线！靠墙腿膝外侧垫一条折叠毛巾更舒适。',
+    steps: [
+      '侧身站立在墙边约半脚距离，外侧腿作为支撑腿站稳（膝盖微解锁不锁死）。',
+      '靠墙一侧腿屈髋屈膝抬起（大腿微抬或小腿自然悬空），膝盖外侧垫毛巾轻贴墙面。',
+      '保持躯干竖直、骨盆水平不歪斜，呼气时用靠墙侧的膝外侧用力向墙面水平推压（约 70% 力度）。',
+      '你会立刻感到【站地的那条支撑腿】屁股外侧强烈酸胀！保持 10–15 秒后放下休息，换边。'
+    ],
+    breathing: '推墙定住期间保持自然呼吸，身体不歪斜。',
+    mistakes: [
+      '整个肩膀和躯干歪着压在墙上借力（只有靠墙腿的膝外侧贴墙！）。',
+      '支撑腿膝盖过度向后锁死或向内扣。'
+    ],
+    dosage: '3 组 × 每侧 3–4 次（每次等长推墙 10–15 秒）',
+    alternatives: ['legs-clamshell', 'legs-side-lying-abduction'],
+    tags: ['等长收缩', '站姿稳膝黑科技', '臀中肌爆发']
   },
   {
     id: 'legs-chair-half-squat',
@@ -1214,7 +1563,7 @@ window.EXERCISES_DATA = [
     ],
     dosage: '金字塔组：左右腿各做 4–6 次 × 每次停顿 8–10 秒',
     alternatives: ['rehab-dead-bug'],
-    tags: ['麦吉尔三巨头', '零腰椎屈曲', '安全练腹']
+    tags: ['等长收缩', '麦吉尔三巨头', '零腰椎屈曲', '安全练腹']
   },
   {
     id: 'rehab-side-plank-modified',
@@ -1245,7 +1594,7 @@ window.EXERCISES_DATA = [
     ],
     dosage: '每侧 4–6 次 × 每次定住 10 秒',
     alternatives: ['rehab-dead-bug'],
-    tags: ['麦吉尔三巨头', '侧链护腰', '台面直腿更护膝']
+    tags: ['等长收缩', '麦吉尔三巨头', '侧链护腰', '台面直腿更护膝']
   },
   {
     id: 'rehab-bird-dog',
@@ -1304,7 +1653,67 @@ window.EXERCISES_DATA = [
     ],
     dosage: '每天 2–3 组 × 15 次静力绷紧 + 20 次踝泵',
     alternatives: [],
-    tags: ['练腿前热身', '滋养半月板', '躺床可做']
+    tags: ['等长收缩', '练腿前热身', '滋养半月板', '躺床可做']
+  },
+  {
+    id: 'rehab-band-pallof-press',
+    name: '弹力带抗旋核心推举（Pallof Press）',
+    enName: 'Band Pallof Press',
+    scene: 'both',
+    bodyPart: 'rehab',
+    equipment: '弹力带',
+    lumbarRisk: 'rehab',
+    meniscusRisk: 'safe',
+    difficulty: '入门',
+    primaryMuscles: ['deep_core', 'obliques'],
+    secondaryMuscles: ['abs', 'glute_med'],
+    summary: '物理治疗师极力推崇的“抗旋护腰王牌”，彻底替代伤腰的俄罗斯转体！',
+    lumbarNote: '不是去拧腰旋转，而是【抵抗】弹力带把你往侧面拉转的趋势！零扭腰剪力，极高效锻炼深层腹横肌、腹斜肌与多裂肌稳定脊柱。',
+    meniscusNote: '双脚略宽于肩稳站、膝盖仅微解锁 5°–10°，无屈蹲和旋转压力（无需半跪姿）。',
+    steps: [
+      '将弹力带一端牢固固定在与胸口同高的门锚、立柱或健身房龙门架上，侧身站立使带子从你身体一侧拉来。',
+      '双手十指交叉握住弹力带拉至胸口正中，向外侧跨出半步使带子绷紧产生侧向拉力。',
+      '沉肩收核心，呼气时将双手笔直向前推至双臂伸直，全力抵抗弹力带把你拉转的力，在最前端等长定住 2–3 秒！',
+      '吸气缓慢收回胸口；每侧做完换转身练另一侧。'
+    ],
+    breathing: '向前推出抗旋时呼气，顶峰稳住不晃，收回吸气。',
+    mistakes: [
+      '双手被弹力带拉偏了中线，或者躯干跟着歪向锚点一侧。',
+      '双肩耸起、腰部过度后仰。'
+    ],
+    dosage: '3 组 × 每侧 10–12 次（每次推出定住 2–3 秒）',
+    alternatives: ['rehab-side-plank-modified', 'rehab-dead-bug'],
+    tags: ['弹力带', '等长收缩', '抗旋护腰王牌', '替代俄罗斯转体']
+  },
+  {
+    id: 'rehab-iso-incline-plank',
+    name: '上斜高台静态平板支撑（护腰改良版）',
+    enName: 'Incline Isometric Plank',
+    scene: 'home',
+    bodyPart: 'rehab',
+    equipment: '无器械',
+    lumbarRisk: 'rehab',
+    meniscusRisk: 'safe',
+    difficulty: '入门',
+    primaryMuscles: ['deep_core', 'abs'],
+    secondaryMuscles: ['serratus', 'glute_max', 'front_delt'],
+    summary: '把传统容易塌腰的地面平板改为上斜短时高张力等长撑，更安全地强化核心抗伸力。',
+    lumbarNote: '传统死撑 2 分钟的地面平板往往后半程都在塌腰压椎间盘！改用【前臂撑稳固桌/沙发沿 + 短时高张力 15–20 秒 × 多组】，同时主动夹臀收腹（轻度骨盆后倾），零塌腰风险。',
+    meniscusNote: '脚尖撑地、膝盖自然伸直不跪地，半月板完全友好。',
+    steps: [
+      '双前臂平行撑在稳固不滑动的矮桌、稳固床沿或沙发扶手上，手肘位于肩膀正下方。',
+      '双脚后撤脚尖撑地，头、背、臀、脚跟成一条笔直斜线。',
+      '主动夹紧臀部并收紧腹部（想象把肚脐轻向脊柱贴近、前臂微微向脚尖方向静力拉扯），立刻激活深层腹壁。',
+      '保持顺畅呼吸等长撑住 15–20 秒，在腰部出现任何下沉迹象前主动结束休息 15 秒，再做下一组。'
+    ],
+    breathing: '短促平稳连续呼吸，切忌憋气发抖硬撑。',
+    mistakes: [
+      '追求单次时长硬撑到腰部下塌反弓（立刻停！短时多次效果远胜硬撑）。',
+      '抬头看前方把颈椎折起，或屁股高高撅成山峰。'
+    ],
+    dosage: '4 组 × 15–20 秒（宁短勿塌，熟练后再逐步降低支撑高度）',
+    alternatives: ['rehab-dead-bug', 'rehab-side-plank-modified'],
+    tags: ['等长收缩', '改良平板', '短时多次防塌腰']
   },
   {
     id: 'rehab-mckenzie-elbows',
@@ -1415,7 +1824,7 @@ window.EXERCISES_DATA = [
       '跟着普通居家腹肌视频做俄罗斯转体或空中单车扭腰。'
     ],
     dosage: '腰突人群强烈建议避开',
-    alternatives: ['rehab-side-plank-modified', 'rehab-dead-bug'],
+    alternatives: ['rehab-band-pallof-press', 'rehab-side-plank-modified', 'rehab-dead-bug'],
     tags: ['屈曲+旋转高危', '腰突严禁']
   },
   {

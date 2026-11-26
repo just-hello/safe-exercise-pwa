@@ -125,7 +125,7 @@
   }
 
   function sceneLabel(ex) {
-    const sceneText = ex.scene === 'gym' ? '健身房' : '居家';
+    const sceneText = ex.scene === 'gym' ? '健身房' : ex.scene === 'both' ? '健身房/居家' : '居家';
     return `${sceneText} · ${ex.equipment}`;
   }
 
@@ -146,9 +146,9 @@
       .map(getEffectiveExercise)
       .filter((ex) => {
         // 1. 顶部场景 Tab
-        if (state.tab === 'gym-back' && !(ex.scene === 'gym' && ex.bodyPart === 'back')) return false;
-        if (state.tab === 'home-chest' && !(ex.scene === 'home' && ex.bodyPart === 'chest')) return false;
-        if (state.tab === 'home-legs' && !(ex.scene === 'home' && ex.bodyPart === 'legs')) return false;
+        if (state.tab === 'gym-back' && ex.bodyPart !== 'back') return false;
+        if (state.tab === 'home-chest' && ex.bodyPart !== 'chest') return false;
+        if (state.tab === 'home-legs' && ex.bodyPart !== 'legs') return false;
         if (state.tab === 'rehab' && !(ex.bodyPart === 'rehab' || ex.lumbarRisk === 'rehab' || ex.meniscusRisk === 'rehab')) return false;
         if (state.tab === 'avoid' && !(ex.lumbarRisk === 'avoid' || ex.meniscusRisk === 'avoid')) return false;
 
@@ -158,6 +158,10 @@
           if (!ok.includes(ex.lumbarRisk) || !ok.includes(ex.meniscusRisk)) return false;
         } else if (state.preset === 'rehab-only') {
           if (ex.lumbarRisk !== 'rehab' && ex.meniscusRisk !== 'rehab') return false;
+        } else if (state.preset === 'band') {
+          if (ex.equipment !== '弹力带') return false;
+        } else if (state.preset === 'isometric') {
+          if (!(ex.tags || []).includes('等长收缩')) return false;
         } else if (state.preset === 'caution-only') {
           if (ex.lumbarRisk !== 'caution' && ex.meniscusRisk !== 'caution') return false;
         } else if (state.preset === 'favorites') {

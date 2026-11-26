@@ -1,4 +1,4 @@
-const CACHE_NAME = 'safe-exercise-pwa-v2';
+const CACHE_NAME = 'safe-exercise-pwa-v3';
 const ASSETS = [
   './',
   './styles.css',

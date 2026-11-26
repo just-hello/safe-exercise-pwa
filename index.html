@@ -34,9 +34,9 @@
     <!-- 场景导航（横向滑动） -->
     <nav class="scene-tabs" id="sceneTabs" aria-label="训练场景切换">
       <button class="scene-tab active" data-tab="all">全部动作</button>
-      <button class="scene-tab" data-tab="gym-back">🏋️ 健身房练背</button>
-      <button class="scene-tab" data-tab="home-chest">🏠 居家练胸</button>
-      <button class="scene-tab" data-tab="home-legs">🏠 居家练腿</button>
+      <button class="scene-tab" data-tab="gym-back">🏋️ 练背</button>
+      <button class="scene-tab" data-tab="home-chest">🏠 练胸</button>
+      <button class="scene-tab" data-tab="home-legs">🏠 练腿</button>
       <button class="scene-tab" data-tab="rehab">🩺 腰膝康复</button>
       <button class="scene-tab" data-tab="avoid">⚠️ 高危避坑</button>
       <button class="scene-tab" data-tab="routines">📋 训练日模板</button>
@@ -68,6 +68,8 @@
         <button class="chip active" data-preset="all">全部等级</button>
         <button class="chip" data-preset="both-safe">✨ 腰膝双友好</button>
         <button class="chip" data-preset="rehab-only">🩺 康复强化</button>
+        <button class="chip" data-preset="band">🪢 弹力带</button>
+        <button class="chip" data-preset="isometric">🔒 等长收缩</button>
         <button class="chip" data-preset="caution-only">🟡 需谨慎控制</button>
         <button class="chip" data-preset="favorites">⭐ 我的常练</button>
       </div>
@@ -99,6 +101,7 @@
           <select id="equipmentFilter">
             <option value="all">全部器械</option>
             <option value="无器械">无器械（居家）</option>
+            <option value="弹力带">弹力带</option>
             <option value="哑铃">哑铃</option>
             <option value="高位下拉/绳索">高位下拉/绳索</option>
             <option value="固定器械">固定器械</option>
