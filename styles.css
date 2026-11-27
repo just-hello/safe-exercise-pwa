@@ -98,6 +98,26 @@ button, input, select, textarea {
   display: none !important;
 }
 
+body.modal-open {
+  overflow: hidden;
+}
+
+.mt-8 {
+  margin-top: 8px;
+}
+
+.mt-12 {
+  margin-top: 12px;
+}
+
+.ml-6 {
+  margin-left: 6px;
+}
+
+.icon-btn.is-fav {
+  color: #f59e0b;
+}
+
 /* 顶部固定栏 */
 .app-header {
   position: sticky;
@@ -535,6 +555,16 @@ button, input, select, textarea {
   border: 1px dashed var(--border);
   border-radius: var(--radius);
   color: var(--text-3);
+}
+
+.empty-state-title {
+  font-size: 15px;
+  margin: 0 0 6px;
+}
+
+.empty-state-sub {
+  font-size: 12.5px;
+  margin: 0;
 }
 
 /* 训练日模板视图 */
@@ -1267,6 +1297,23 @@ button, input, select, textarea {
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
+}
+
+.btn-danger {
+  padding: 9px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--avoid-border);
+  background: var(--avoid-bg);
+  color: var(--avoid-text);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-danger.is-armed {
+  background: #dc2626;
+  border-color: #dc2626;
+  color: #ffffff;
 }
 
 .save-hint {

@@ -2,3 +2,5 @@
 Thumbs.db
 *.log
 .vscode/
+safe-exercise-backup-*.json
+*.backup.json

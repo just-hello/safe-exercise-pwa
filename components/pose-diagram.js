@@ -41,7 +41,17 @@
     return String(str)
       .replace(/&/g, '&amp;')
       .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;');
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function cssEscape(value) {
+    const str = String(value);
+    if (typeof CSS !== 'undefined' && typeof CSS.escape === 'function') {
+      return CSS.escape(str);
+    }
+    return str.replace(/[^a-zA-Z0-9_-]/g, '\\$&');
   }
 
   function renderProps(props = [], pose) {
@@ -1486,16 +1496,20 @@
 
   // 渲染包含「连贯分步图」与「▶ 动态演示」切换控件的完整 HTML
   window.renderPoseSection = function renderPoseSection(exerciseId) {
+    if (typeof exerciseId !== 'string' || !Object.prototype.hasOwnProperty.call(POSES, exerciseId)) {
+      return '';
+    }
     const frames = POSES[exerciseId];
     if (!frames || frames.length < 2) return '';
+    const safeId = esc(exerciseId);
 
     return `
-      <div class="pose-box" data-pose-id="${exerciseId}">
+      <div class="pose-box" data-pose-id="${safeId}">
         <div class="pose-toolbar">
           <span class="pose-mode-hint">📐 连贯分步示意（矢量零耗内存）</span>
-          <button type="button" class="pose-toggle-btn" data-pose-toggle="${exerciseId}">▶ 动态演示</button>
+          <button type="button" class="pose-toggle-btn" data-pose-toggle="${safeId}">▶ 动态演示</button>
         </div>
-        <div class="pose-frames-grid" data-pose-grid="${exerciseId}">
+        <div class="pose-frames-grid" data-pose-grid="${safeId}">
           ${frames
             .map(
               (fr) => `
@@ -1506,9 +1520,9 @@
             )
             .join('')}
         </div>
-        <div class="pose-anim-stage hidden" data-pose-stage="${exerciseId}">
-          <div class="pose-anim-canvas" data-pose-canvas="${exerciseId}"></div>
-          <div class="pose-frame-label" data-pose-anim-label="${exerciseId}"></div>
+        <div class="pose-anim-stage hidden" data-pose-stage="${safeId}">
+          <div class="pose-anim-canvas" data-pose-canvas="${safeId}"></div>
+          <div class="pose-frame-label" data-pose-anim-label="${safeId}"></div>
         </div>
       </div>
     `;
@@ -1526,14 +1540,18 @@
 
   window.initPoseControls = function initPoseControls(containerEl, exerciseId) {
     window.stopPoseAnimation();
+    if (typeof exerciseId !== 'string' || !Object.prototype.hasOwnProperty.call(POSES, exerciseId)) {
+      return;
+    }
     const frames = POSES[exerciseId];
     if (!frames || frames.length < 2) return;
 
-    const btn = containerEl.querySelector(`[data-pose-toggle="${exerciseId}"]`);
-    const grid = containerEl.querySelector(`[data-pose-grid="${exerciseId}"]`);
-    const stage = containerEl.querySelector(`[data-pose-stage="${exerciseId}"]`);
-    const canvas = containerEl.querySelector(`[data-pose-canvas="${exerciseId}"]`);
-    const labelEl = containerEl.querySelector(`[data-pose-anim-label="${exerciseId}"]`);
+    const escapedId = cssEscape(exerciseId);
+    const btn = containerEl.querySelector(`[data-pose-toggle="${escapedId}"]`);
+    const grid = containerEl.querySelector(`[data-pose-grid="${escapedId}"]`);
+    const stage = containerEl.querySelector(`[data-pose-stage="${escapedId}"]`);
+    const canvas = containerEl.querySelector(`[data-pose-canvas="${escapedId}"]`);
+    const labelEl = containerEl.querySelector(`[data-pose-anim-label="${escapedId}"]`);
     if (!btn || !grid || !stage || !canvas) return;
 
     let playing = false;

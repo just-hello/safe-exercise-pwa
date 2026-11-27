@@ -3,6 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="referrer" content="no-referrer" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; script-src 'self' file:; style-src 'self' file:; img-src 'self' file:; manifest-src 'self'; connect-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none';"
+  />
   <meta name="theme-color" content="#0f766e" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
@@ -163,11 +168,12 @@
       <div class="info-modal-body">
         <p class="muted-text">你的收藏、按医嘱自定义修改的腰膝风险等级以及训练笔记都保存在本机浏览器中。换手机或清理缓存前可导出 JSON 备份。</p>
         <div class="backup-actions">
-          <button id="btnExportData" class="btn-primary">导出个人数据 (JSON)</button>
+          <button id="btnExportData" class="btn-primary" type="button">导出个人数据 (JSON)</button>
           <label class="btn-secondary file-label">
             导入备份文件
             <input type="file" id="importFileInput" accept="application/json" hidden />
           </label>
+          <button id="btnClearAllData" class="btn-danger" type="button">清空本机个人记录</button>
         </div>
         <p id="backupStatus" class="backup-status"></p>
       </div>

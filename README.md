@@ -27,10 +27,12 @@ python -m http.server 8080 --bind 0.0.0.0
 
 查看本机局域网 IP（例如 `192.168.1.10`），手机浏览器访问 `http://192.168.1.10:8080` 即可使用。
 
+> **局域网安全提示**：`--bind 0.0.0.0` 会向同一 Wi-Fi 下的所有设备开放只读访问（含 `.git` 目录），**仅限可信家庭 Wi-Fi 临时使用**，切勿在公共 Wi-Fi 下开启，也不要将个人导出的 JSON 备份文件保存在本项目目录内。
+
 ### 方式二：免费部署到公网并安装为手机 App（推荐，健身房随时用）
 本项目为纯静态文件，无需打包构建，任选其一即可获得 HTTPS 网址：
-1. **Cloudflare Pages**（国内手机访问稳定）：直接把整个文件夹拖拽上传到 Cloudflare Pages。
-2. **GitHub Pages**：推送到 GitHub 仓库后，在 `Settings -> Pages` 选择 `main` 分支根目录部署。
+1. **Cloudflare Pages**（国内手机访问稳定，**最推荐**：独立域名隔离本地数据，且自动生效根目录 `_headers` 完整 HTTP 安全响应头与严格 CSP）：直接把整个文件夹拖拽上传或关联仓库部署到 Cloudflare Pages。
+2. **GitHub Pages**（通过 `index.html` 内置 `<meta>` CSP 与 Referrer 策略兜底）：推送到 GitHub 仓库后，在 `Settings -> Pages` 选择 `main` 分支根目录部署；注意同一 GitHub 账号下的 Pages 子项目共享 `localStorage` 作用域。
 
 部署获得 HTTPS 链接后，在手机上即可像原生 App 一样离线使用：
 - **iPhone (Safari)**：打开链接 → 点底部「分享」→「添加到主屏幕」。
